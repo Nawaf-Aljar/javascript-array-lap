@@ -110,6 +110,36 @@ console.log(" FizzBuzz: ", fizzbuzz)
 
 console.log("==========")
 
-
 //Exercise 13
 
+const numArrays = [
+	[100, 5, 23],
+	[15, 21, 72, 9],
+	[45, 66],
+	[7, 81, 90]
+]
+const numList = numArrays[3]
+console.log('Exercise 13 result:', numList)
+
+
+console.log("==========")
+
+
+//Exercise 14
+
+const num1 = numArrays[2][1]
+console.log("Exercise 14 Result: ", num1)
+
+console.log("==========")
+
+
+//Exercise 15
+
+let total = 0
+numArrays.forEach(num2 => {
+    num2.forEach(num3 => {
+        total += num3
+    })
+})
+
+console.log("Exercise 15 Result:\n ", total)
